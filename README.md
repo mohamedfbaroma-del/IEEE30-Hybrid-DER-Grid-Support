@@ -1,4 +1,4 @@
-# IEEE30-Hybrid-PV-Battery-Hydrogen-Optimization
+# IEEE30-Hybrid-DER-Grid-Support
 
 Password-protected review archive for the paper's code. The password is not in this repository and is shared through the editorial/review channel; the active repository stays private until publication.
 
